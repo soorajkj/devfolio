@@ -36,8 +36,8 @@ export default function Footer() {
               <div className="flex flex-col items-center justify-between p-6 lg:flex-row">
                 <div className="flex items-center">
                   <p className="text-sm">
-                    © {new Date().getFullYear()} Soorajkj.portfolio. All rights
-                    reserved.
+                    © {new Date().getFullYear()} soorajkj.vercel.app | All
+                    rights reserved.
                   </p>
                 </div>
               </div>

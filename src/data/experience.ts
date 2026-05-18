@@ -2,20 +2,20 @@ export const experience = [
   {
     organization: "Picominds",
     designation: "Senior Frontend Developer",
-    type: "Full-time",
+    type: "Contract",
     icon: "/images/picominds.webp",
     start_date: "May 2024",
     end_date: "Present",
     location: "Thrissur, Kerala, India",
     location_type: "Remote",
     description: [
-      "Spearheaded the development of modular and reusable UI components using React.js and TypeScript, significantly reducing development time for new features across multiple projects.",
-      "Translated complex design systems from Figma into responsive, pixel-perfect web interfaces using Tailwind CSS, ensuring consistency and high fidelity across devices and browsers.",
-      "Integrated dynamic data flows using REST APIs and React Query, optimizing load times and improving user experience through efficient caching and background data fetching.",
-      "Collaborated cross-functionally with backend developers, designers, and product managers in an Agile environment to deliver high-impact features within tight deadlines.",
-      "Led the refactoring of legacy codebases into modern, maintainable component architecture, improving code readability, scalability, and onboarding for new team members.",
-      "Implemented accessibility best practices (WCAG) and performance enhancements, resulting in measurable improvements to Lighthouse scores and Core Web Vitals.",
-      "Actively participated in daily standups, sprint planning, and code reviews, contributing to a collaborative engineering culture and continuous improvement in development workflows.",
+      "Developed and delivered production-grade web applications, owning features end-to-end from implementation to deployment across frontend and backend workflows.",
+      "Built reusable component systems and scalable UI architecture using React.js, Next.js, and TypeScript, improving development speed and maintaining consistency across multiple client projects.",
+      "Converted complex Figma designs into responsive, accessible, and pixel-accurate interfaces using Tailwind CSS and modern frontend practices, including animations and micro-interactions.",
+      "Implemented structured client and server state management using React Query, Zustand, and REST APIs, enabling predictable data flow and efficient UI updates across complex applications.",
+      "Improved application performance, accessibility, and SEO by resolving rendering bottlenecks, reducing layout shifts, and optimizing frontend rendering behavior for better Lighthouse and Core Web Vitals scores.",
+      "Refactored legacy frontend codebases into maintainable component-driven architecture, improving scalability, readability, and onboarding experience for new developers.",
+      "Collaborated closely with designers, backend engineers, and product teams in Agile workflows, participating in sprint planning, code reviews, and feature discussions to deliver high-impact releases under tight timelines.",
     ],
     skills: [""],
   },
@@ -29,21 +29,13 @@ export const experience = [
     location: "Kochi, Kerala, India",
     location_type: "On-site",
     description: [
-      "Developed and maintained responsive, cross-browser-compatible user interfaces using HTML5, CSS3, JavaScript, and SCSS, ensuring clean structure and accessibility across devices and platforms.",
-
-      "Created and enhanced interactive web dashboards using React.js, focusing on reusable components, modular structure, and efficient state management for scalable frontend architecture.",
-
-      "Transformed high-fidelity designs from tools like Figma and Adobe XD into pixel-perfect, production-ready UIs, collaborating closely with design teams to ensure visual consistency and user experience alignment.",
-
-      "Styled interfaces using modern CSS frameworks such as Tailwind CSS and Bootstrap, enabling rapid development and theming across multiple client projects.",
-
-      "Integrated REST APIs and dynamic backend data into React applications, improving interactivity, performance, and real-time content delivery through proper state and lifecycle handling.",
-
-      "Diagnosed and resolved frontend bugs, layout inconsistencies, and UI/UX issues, contributing to performance optimizations and a more stable user-facing product.",
-
-      "Worked in an Agile development environment, participating in daily stand-ups, sprint planning, and peer code reviews to maintain clear communication and team alignment throughout development cycles.",
-
-      "Gained practical experience with Git version control and collaborative workflows using GitHub/GitLab, supporting clean commit histories, branch management, and pull request reviews.",
+      "Developed responsive, production-ready user interfaces using React.js, JavaScript, HTML, CSS, and SCSS, ensuring cross-browser compatibility and accessibility across devices.",
+      "Built interactive dashboards and modular frontend systems using reusable React components and structured state management for scalable UI development.",
+      "Translated Figma and Adobe XD designs into maintainable, pixel-perfect frontend implementations while ensuring consistency with design systems and user experience expectations.",
+      "Integrated REST APIs and backend services to create dynamic, data-driven user experiences with efficient state handling and smooth UI interactions.",
+      "Styled and maintained frontend interfaces using Tailwind CSS, SCSS, and Bootstrap to support rapid development and consistent theming across multiple projects.",
+      "Diagnosed and resolved UI inconsistencies, frontend bugs, and performance issues, improving application stability and overall user experience in production environments.",
+      "Worked within Agile development cycles, contributing to sprint planning, daily standups, peer code reviews, and Git-based collaborative workflows.",
     ],
     skills: [""],
   },

@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function OpenToWork({ open }: { open: boolean }) {
+export default function OpenToWork({ open = true }: { open?: boolean }) {
   if (!open) return null;
 
   return (

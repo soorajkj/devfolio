@@ -23,5 +23,5 @@ export default function TimeComponent() {
 
   if (!time) return null;
 
-  return <span>{time}</span>;
+  return <span className="text-sm">{time}</span>;
 }

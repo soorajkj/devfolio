@@ -17,30 +17,33 @@ export default function Readme() {
           </p>
 
           <p>
-            With <strong>3+ years of experience</strong> in the industry, I have
-            worked on building{" "}
+            With <strong>over 4+ years of experience</strong> in the industry, I
+            have worked on building{" "}
             <strong>
               scalable, accessible, and performant digital experiences
             </strong>
             . My approach to development is <strong>human-centered</strong>,
             ensuring that every interface is not only visually appealing but
-            also intuitive and functional.
+            also intuitive and functional. While my primary expertise is in
+            frontend engineering, I also have backend experience working with
+            technologies like <strong>Node.js</strong>, <strong>Prisma</strong>,
+            and <strong>PostgreSQL</strong>, which helps me collaborate
+            effectively across the full stack.
           </p>
 
           <p>
-            Currently, I’m focused on{" "}
-            <strong>creating a custom Tailwind CSS plugin</strong> to streamline
-            theming and improve design consistency across projects. I thrive on
-            writing <strong>clean, maintainable code</strong>, collaborating
-            with teams, and staying up to date with the latest{" "}
-            <strong>UI/UX trends</strong>.
+            Recently, I’ve been exploring areas such as authentication systems,
+            scalable frontend architecture, real-time applications, and design
+            consistency through reusable component systems and Tailwind CSS
+            tooling.
           </p>
 
           <p>
             When I’m not coding, you’ll probably find me{" "}
             <strong>
               experimenting with design systems, learning new technologies, or
-              refining my personal projects
+              refining my personal projects and stay updated with the evolving
+              frontend ecosystem.
             </strong>
             .
           </p>

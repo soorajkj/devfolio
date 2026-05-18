@@ -1,6 +1,7 @@
 import React from "react";
 import Container from "./core/container";
 import Project from "./Project";
+import { PROJECTS } from "@/data/projects";
 
 export default function Projects() {
   return (
@@ -19,12 +20,9 @@ export default function Projects() {
             </p>
           </div>
           <div className="grid gap-4 p-2 sm:grid-cols-2 lg:grid-cols-3">
-            <Project />
-            <Project />
-            <Project />
-            <Project />
-            <Project />
-            <Project />
+            {PROJECTS.map((project, i) => (
+              <Project key={i.toString()} project={project} />
+            ))}
           </div>
         </div>
       </Container>
